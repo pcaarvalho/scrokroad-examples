@@ -36,6 +36,8 @@ export SCROKROAD_MODEL=<model-id>
 | [`python-anthropic/`](python-anthropic) | Anthropic Python SDK, base URL without `/v1`. |
 | [`node-openai/`](node-openai) | OpenAI JS SDK with streaming. |
 | [`mcp/`](mcp) | MCP configs for Claude Code, Cursor and VS Code (Copilot), plus a free `verify.sh`. |
+| [`goose/`](goose) | Goose declarative custom provider (`scrokroad.json`). |
+| [`security-tools/`](security-tools) | Base-URL settings for Strix, PentestAgent and RAPTOR (authorised security work only; config shapes, not yet run end-to-end). |
 | [`budgets/`](budgets) | Per-key spend limits, stopping on `402`, and an idempotent MCP `run_inference` replay. |
 
 Claude Code and OpenCode are verified with real tool-calling sessions. The OpenAI and Anthropic SDKs (Python, JS/TS) are tested unmodified. Each folder's README names the client version it was tested with.

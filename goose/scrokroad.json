@@ -1,0 +1,50 @@
+{
+  "name": "scrokroad",
+  "engine": "openai",
+  "display_name": "Scrokroad",
+  "description": "OpenAI-compatible gateway for open-weight models and uncensored variants (DeepSeek, Kimi, GLM, MiniMax), billed from prepaid USD credits with per-key spend limits",
+  "api_key_env": "SCROKROAD_API_KEY",
+  "base_url": "https://api.scrokroad.com/v1",
+  "dynamic_models": false,
+  "supports_streaming": true,
+  "model_doc_link": "https://scrokroad.com/models",
+  "setup_steps": [
+    "Create an account at https://scrokroad.com and add credits on the billing page",
+    "Create an API key in the console under API keys",
+    "Paste the key above as SCROKROAD_API_KEY"
+  ],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "context_limit": 1048576
+    },
+    {
+      "name": "deepseek-v4.1-flash-1214",
+      "context_limit": 1048576
+    },
+    {
+      "name": "glm-5.3-flash-uncensored",
+      "context_limit": 1048576
+    },
+    {
+      "name": "glm-5.3-uncensored",
+      "context_limit": 1048576
+    },
+    {
+      "name": "kimi-k3.1-pro",
+      "context_limit": 1048576
+    },
+    {
+      "name": "kimi-k3.1-pro-turbo",
+      "context_limit": 1048576
+    },
+    {
+      "name": "kimi-k3.1-pro-uncensored",
+      "context_limit": 1048576
+    },
+    {
+      "name": "minimax-m3.1-flash",
+      "context_limit": 1048576
+    }
+  ]
+}
