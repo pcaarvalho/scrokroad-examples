@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "scrokroad": {
+      "type": "http",
+      "url": "https://api.scrokroad.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SCROKROAD_API_KEY}"
+      }
+    }
+  }
+}

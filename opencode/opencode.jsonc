@@ -1,0 +1,15 @@
+// opencode.jsonc (project root). Needs SCROKROAD_API_KEY in the environment of the process
+// that serves requests: see README.md about the background service and --standalone.
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "scrokroad/{env:SCROKROAD_MODEL}",
+  "providers": {
+    "scrokroad": {
+      "name": "Scrokroad",
+      "env": ["SCROKROAD_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": { "baseURL": "https://api.scrokroad.com/v1" },
+      "models": { "{env:SCROKROAD_MODEL}": { "name": "{env:SCROKROAD_MODEL}" } }
+    }
+  }
+}

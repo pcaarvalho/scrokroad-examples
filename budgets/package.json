@@ -1,0 +1,8 @@
+{
+  "name": "scrokroad-budgets",
+  "private": true,
+  "type": "module",
+  "scripts": { "replay": "tsx mcp-replay.ts" },
+  "dependencies": { "@modelcontextprotocol/client": "2.5.0" },
+  "devDependencies": { "tsx": "^4.0.0" }
+}
