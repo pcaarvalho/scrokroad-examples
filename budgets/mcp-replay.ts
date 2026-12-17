@@ -9,6 +9,14 @@ await client.connect(new StreamableHTTPClientTransport(url, {
   requestInit: { headers: { Authorization: "Bearer " + process.env.SCROKROAD_API_KEY } },
 }));
 
+interface InferenceResult {
+  status: string;
+  request_id: string;
+  replayed?: boolean;
+  output: unknown;
+  cost: { charged_usd: string };
+}
+
 async function runInference(args: Record<string, unknown>) {
   const result = await client.callTool({ name: "run_inference", arguments: args });
   if (result.isError) {
@@ -17,7 +25,7 @@ async function runInference(args: Record<string, unknown>) {
     const { error } = JSON.parse(first?.text ?? "{}");
     throw new Error(`${error?.code}: ${error?.message}`);
   }
-  return result.structuredContent as any;
+  return result.structuredContent as InferenceResult;
 }
 
 const args = {
