@@ -1,0 +1,18 @@
+# Docker Agent with Scrokroad as the built-in provider.
+# Needs SCROKROAD_API_KEY in the environment. Model ids: https://scrokroad.com/models
+models:
+  scrokroad_model:
+    provider: scrokroad
+    model: minimax-m3.1-flash
+
+agents:
+  root:
+    model: scrokroad_model
+    description: Assistant on Scrokroad
+    instruction: You are a concise assistant.
+    toolsets:
+      # File access stays inside the directory you start the agent from.
+      - type: filesystem
+        allow_list:
+          - "."
+      - type: think

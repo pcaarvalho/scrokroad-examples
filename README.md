@@ -52,6 +52,7 @@ curl https://api.scrokroad.com/v1/chat/completions \
 | [`n8n/`](n8n) | n8n's built-in OpenAI credential with Scrokroad's Base URL: AI Agent / LLM Chain, plus an importable workflow. |
 | [`codexbar/`](codexbar) | Local CodexBar plugin: your credit balance in the macOS menu bar (one free `GET /v1/credits`). |
 | [`mcp/`](mcp) | MCP configs for Claude Code, Cursor and VS Code (Copilot), plus a free `verify.sh`. |
+| [`docker-agent/`](docker-agent) | Docker Agent's built-in `scrokroad` provider: basic, image input (`capabilities.image`) and reasoning off (`extra_body`). Run end-to-end. |
 | [`goose/`](goose) | Goose declarative custom provider (`scrokroad.json`). |
 | [`inspect-ai/`](inspect-ai) | Inspect AI evals with `--model openai-api/scrokroad/<model>` (no plugin). Run end-to-end. |
 | [`promptfoo/`](promptfoo) | promptfoo `openai:chat` provider with `apiBaseUrl`. Run end-to-end. |

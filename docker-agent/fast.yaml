@@ -1,0 +1,16 @@
+# Reasoning off. `thinking_budget` does not send reasoning_effort to Scrokroad,
+# so pass it in the request body. Only for models whose page lists the "off" level
+# (for example deepseek-v4.1-flash, deepseek-v4.1-flash-uncensored, qwen4-35b-uncensored).
+models:
+  scrokroad_fast:
+    provider: scrokroad
+    model: deepseek-v4.1-flash
+    provider_opts:
+      extra_body:
+        reasoning_effort: none
+
+agents:
+  root:
+    model: scrokroad_fast
+    description: Fast answers on Scrokroad, no reasoning tokens
+    instruction: You are a concise assistant.
