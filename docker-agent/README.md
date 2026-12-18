@@ -55,7 +55,7 @@ Use it only with models whose page lists the **off** reasoning level, for exampl
 - A request without balance is refused before inference with `402 insufficient_credits` and is not charged: add credits in the console.
 - Docker Agent collects anonymous usage data by default; set `TELEMETRY_ENABLED=false` to turn it off.
 - Requests carry `User-Agent: Cagent/<version> (<os>; <arch>)`.
-- On our `basic.yaml` run, Docker Agent sent a second, longer request to the same model after the answer (it looks like session-title generation; not confirmed). It ended unfinished and was billed for its prompt and the output delivered, US$0.000086.
+- On our `basic.yaml` run, Docker Agent sent a second request to the same model after the answer (it looks like session-title generation; not confirmed). It is billed like any other request.
 - Embeddings are not available on Scrokroad, so leave RAG embedding models on another provider.
 
 Status: run end-to-end on 2026-12-18 against production with Docker Agent built from `main` at d346ea1: `basic.yaml` (text), `vision.yaml` (an attached PNG, answered correctly) and `fast.yaml` (no reasoning tokens). Without `capabilities.image`, the captured request had no image part. To be re-run with the first release binary that includes the provider.
