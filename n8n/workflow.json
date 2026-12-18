@@ -1,0 +1,35 @@
+{
+  "name": "Scrokroad chat (OpenAI credential + Base URL)",
+  "nodes": [
+    {
+      "id": "1b0f3c8e-0001-4c3a-9a51-000000000001",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [0, 0],
+      "webhookId": "scrokroad-chat",
+      "parameters": { "httpMethod": "GET", "path": "scrokroad-chat", "responseMode": "lastNode", "options": {} }
+    },
+    {
+      "id": "1b0f3c8e-0002-4c3a-9a51-000000000002",
+      "name": "Basic LLM Chain",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [300, 0],
+      "parameters": { "promptType": "define", "text": "={{ $json.query.q }}" }
+    },
+    {
+      "id": "1b0f3c8e-0003-4c3a-9a51-000000000003",
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [300, 200],
+      "parameters": { "model": { "__rl": true, "mode": "id", "value": "deepseek-v4.1-flash" }, "options": {} }
+    }
+  ],
+  "connections": {
+    "Webhook": { "main": [[{ "node": "Basic LLM Chain", "type": "main", "index": 0 }]] },
+    "OpenAI Chat Model": { "ai_languageModel": [[{ "node": "Basic LLM Chain", "type": "ai_languageModel", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

@@ -49,6 +49,7 @@ curl https://api.scrokroad.com/v1/chat/completions \
 | [`python-anthropic/`](python-anthropic) | Anthropic Python SDK, base URL without `/v1`. |
 | [`node-openai/`](node-openai) | OpenAI JS SDK with streaming. |
 | [`langchain/`](langchain) | LangChain `ChatOpenAI`: invoke, stream with usage, tool call. |
+| [`n8n/`](n8n) | n8n's built-in OpenAI credential with Scrokroad's Base URL: AI Agent / LLM Chain, plus an importable workflow. |
 | [`codexbar/`](codexbar) | Local CodexBar plugin: your credit balance in the macOS menu bar (one free `GET /v1/credits`). |
 | [`mcp/`](mcp) | MCP configs for Claude Code, Cursor and VS Code (Copilot), plus a free `verify.sh`. |
 | [`goose/`](goose) | Goose declarative custom provider (`scrokroad.json`). |
