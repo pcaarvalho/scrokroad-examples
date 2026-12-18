@@ -1,0 +1,17 @@
+{
+  "language_models": {
+    "openai_compatible": {
+      "scrokroad": {
+        "api_url": "https://api.scrokroad.com/v1",
+        "available_models": [
+          {
+            "name": "deepseek-v4.1-flash",
+            "display_name": "DeepSeek V4.1 Flash (Scrokroad)",
+            "max_tokens": 1048576,
+            "capabilities": { "tools": true, "images": false }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Excerpt to merge into your librechat.yaml (keep your own `version:` line).
+# SCROKROAD_API_KEY is read from the server environment (.env), never from this file.
+endpoints:
+  custom:
+    - name: "Scrokroad"
+      apiKey: "${SCROKROAD_API_KEY}"
+      baseURL: "https://api.scrokroad.com/v1"
+      models:
+        default: ["deepseek-v4.1-flash", "qwen4-35b-uncensored"]
+        fetch: true
+      titleConvo: true
+      titleModel: "deepseek-v4.1-flash"
+      modelDisplayLabel: "Scrokroad"

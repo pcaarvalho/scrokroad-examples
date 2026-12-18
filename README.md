@@ -19,7 +19,7 @@ One key works for all three. Streaming and tool calls are supported.
 ## Setup
 
 1. [Create an account](https://scrokroad.com/signup?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme) and add credits ($5 to $500 per top-up; credit never expires).
-2. Create an API key **with a spend limit**. Keys are shown once and stored only as a hash.
+2. Create an API key (a per-key spend limit is optional). Keys are shown once and stored only as a hash.
 3. Pick an exact model id on the [models page](https://scrokroad.com/models?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme).
 4. Export both values. Every example reads them from the environment:
 
@@ -53,6 +53,11 @@ curl https://api.scrokroad.com/v1/chat/completions \
 | [`codexbar/`](codexbar) | Local CodexBar plugin: your credit balance in the macOS menu bar (one free `GET /v1/credits`). |
 | [`mcp/`](mcp) | MCP configs for Claude Code, Cursor and VS Code (Copilot), plus a free `verify.sh`. |
 | [`goose/`](goose) | Goose declarative custom provider (`scrokroad.json`). |
+| [`inspect-ai/`](inspect-ai) | Inspect AI evals with `--model openai-api/scrokroad/<model>` (no plugin). Run end-to-end. |
+| [`promptfoo/`](promptfoo) | promptfoo `openai:chat` provider with `apiBaseUrl`. Run end-to-end. |
+| [`librechat/`](librechat) | LibreChat custom endpoint in `librechat.yaml`. Documented, not run. |
+| [`zed/`](zed) | Zed Agent Panel, `language_models.openai_compatible`. Documented, not run. |
+| [`openhands/`](openhands) | OpenHands LLM settings: `openai/<model>` + Base URL. Documented, not run. |
 | [`security-tools/`](security-tools) | Base-URL settings for Strix, PentestAgent and RAPTOR (authorised security work only; config shapes, not yet run end-to-end). |
 | [`budgets/`](budgets) | Per-key spend limits, stopping on `402`, and an idempotent MCP `run_inference` replay. |
 

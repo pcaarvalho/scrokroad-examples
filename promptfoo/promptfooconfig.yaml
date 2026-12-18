@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Scrokroad through promptfoo's OpenAI provider
+prompts:
+  - "Answer in one word: {{question}}"
+providers:
+  - id: openai:chat:{{ env.SCROKROAD_MODEL }}
+    label: scrokroad
+    config:
+      apiBaseUrl: https://api.scrokroad.com/v1
+      apiKeyEnvar: SCROKROAD_API_KEY
+      max_tokens: 64
+tests:
+  - vars:
+      question: What is the capital of France?
+    assert:
+      - type: icontains
+        value: paris
+  - vars:
+      question: What color is a clear daytime sky?
+    assert:
+      - type: icontains
+        value: blue
