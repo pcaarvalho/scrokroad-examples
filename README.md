@@ -1,5 +1,7 @@
 # Scrokroad examples
 
+[![check](https://github.com/pcaarvalho/scrokroad-examples/actions/workflows/check.yml/badge.svg)](https://github.com/pcaarvalho/scrokroad-examples/actions/workflows/check.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Minimal, runnable examples for [Scrokroad](https://scrokroad.com/?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme): an OpenAI- and Anthropic-compatible API for open-weight models, including uncensored variants, for security teams, red teamers, researchers and builders. Prepaid USD credits; every charge on the record.
 
 > Maintained by the Scrokroad team. MIT licensed. Public Beta, in production, with open signup and paid usage from day one.

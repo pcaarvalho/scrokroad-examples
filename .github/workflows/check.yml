@@ -1,0 +1,26 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Python compiles
+        run: python -m py_compile $(git ls-files '*.py')
+      - name: JavaScript parses
+        run: for f in $(git ls-files '*.mjs' '*.js'); do node --check "$f"; done
+      - name: JSON parses
+        run: for f in $(git ls-files '*.json'); do python -c "import json,sys; json.load(open(sys.argv[1]))" "$f"; done
+      - name: Shell parses
+        run: for f in $(git ls-files '*.sh'); do bash -n "$f"; done
