@@ -2,7 +2,7 @@
 
 Scrokroad is a built-in provider in [Docker Agent](https://github.com/docker/docker-agent): set `provider: scrokroad` (or prefix a model id with `scrokroad/`) and export your key. No base URL or custom provider block is needed.
 
-> The provider was merged into Docker Agent's `main` on 2026-12-18 (docker/docker-agent#5260) and ships from the first release after v1.172.0. Until then, build Docker Agent from `main`, or use the generic OpenAI-compatible setup with `base_url: https://api.scrokroad.com/v1`.
+> The provider was merged into Docker Agent's `main` on 2026-12-18 (docker/docker-agent#5260) and is expected in the first release after v1.172.0. Releases up to v1.172.0 do not know `provider: scrokroad`; until the next release, build Docker Agent from `main` to use these files.
 
 ```bash
 export SCROKROAD_API_KEY=sk_sr_...   # never commit it
@@ -55,6 +55,7 @@ Use it only with models whose page lists the **off** reasoning level, for exampl
 - A request without balance is refused before inference with `402 insufficient_credits` and is not charged: add credits in the console.
 - Docker Agent collects anonymous usage data by default; set `TELEMETRY_ENABLED=false` to turn it off.
 - Requests carry `User-Agent: Cagent/<version> (<os>; <arch>)`.
+- On our `basic.yaml` run, Docker Agent sent a second, longer request to the same model after the answer (it looks like session-title generation; not confirmed). It ended unfinished and was billed for its prompt and the output delivered, US$0.000086.
 - Embeddings are not available on Scrokroad, so leave RAG embedding models on another provider.
 
 Status: run end-to-end on 2026-12-18 against production with Docker Agent built from `main` at d346ea1: `basic.yaml` (text), `vision.yaml` (an attached PNG, answered correctly) and `fast.yaml` (no reasoning tokens). Without `capabilities.image`, the captured request had no image part. To be re-run with the first release binary that includes the provider.
