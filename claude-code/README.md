@@ -2,7 +2,7 @@
 
 ```bash
 export SCROKROAD_API_KEY=sk_sr_...   # a dedicated key with a spend limit
-export SCROKROAD_MODEL=<model-id>    # exact id with tool support: https://scrokroad.com/models
+export SCROKROAD_MODEL=<model-id>    # exact id with tool support: https://scrokroad.com/models?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=claude-code
 source claude-code/env.sh
 claude
 ```

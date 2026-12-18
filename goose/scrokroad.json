@@ -7,9 +7,9 @@
   "base_url": "https://api.scrokroad.com/v1",
   "dynamic_models": false,
   "supports_streaming": true,
-  "model_doc_link": "https://scrokroad.com/models",
+  "model_doc_link": "https://scrokroad.com/models?utm_source=goose&utm_medium=provider-config&utm_campaign=distribution-1217&utm_content=model-doc-link",
   "setup_steps": [
-    "Create an account at https://scrokroad.com and add credits on the billing page",
+    "Create an account at https://scrokroad.com/signup?utm_source=goose&utm_medium=provider-config&utm_campaign=distribution-1217&utm_content=setup and add credits on the billing page",
     "Create an API key in the console under API keys",
     "Paste the key above as SCROKROAD_API_KEY"
   ],

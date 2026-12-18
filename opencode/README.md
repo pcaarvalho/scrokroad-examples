@@ -1,7 +1,7 @@
 # OpenCode on Scrokroad models
 
 1. Copy [`opencode.jsonc`](opencode.jsonc) to your project root.
-2. Export the key and model id (exact id from https://scrokroad.com/models):
+2. Export the key and model id (exact id from https://scrokroad.com/models?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=opencode):
 
 ```bash
 export SCROKROAD_API_KEY=sk_sr_...

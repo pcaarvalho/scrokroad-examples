@@ -14,7 +14,7 @@ OPENAI_API_BASE=https://api.scrokroad.com/v1
 { "version": 1, "brokers": [ { "name": "scrokroad",
   "upstream_base_url": "https://api.scrokroad.com", "api_path": "/v1" } ] }
 
-## Claude Code (verified client; https://scrokroad.com/docs/coding-agents)
+## Claude Code (verified client; https://scrokroad.com/docs/coding-agents?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=security-tools)
 export ANTHROPIC_BASE_URL=https://api.scrokroad.com
 export ANTHROPIC_AUTH_TOKEN="$SCROKROAD_API_KEY"
 export ANTHROPIC_MODEL=<model-id>   # pin every model slot to the same id
