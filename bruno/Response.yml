@@ -1,0 +1,31 @@
+info:
+  name: Response
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/responses"
+  body:
+    type: json
+    data: |-
+      {
+        "model": "{{model}}",
+        "max_output_tokens": 300,
+        "input": "Say hello in five words."
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("status is 200", function () {
+          expect(res.getStatus()).to.equal(200);
+        });
+
+settings:
+  encodeUrl: true
+
+docs: |-
+  OpenAI Responses format, stateless: send the whole conversation each time. Paid.

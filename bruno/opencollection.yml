@@ -1,0 +1,22 @@
+opencollection: 1.0.0
+
+info:
+  name: Scrokroad API
+  version: "1"
+
+request:
+  auth:
+    type: bearer
+    token: "{{process.env.SCROKROAD_API_KEY}}"
+
+docs:
+  content: |-
+    OpenAI- and Anthropic-compatible API for open-weight models. Create a `.env` file in this folder with
+    `SCROKROAD_API_KEY` and `SCROKROAD_MODEL` (see the README). Model ids: https://scrokroad.com/models
+  type: text/markdown
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

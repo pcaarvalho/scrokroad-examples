@@ -50,6 +50,7 @@ curl https://api.scrokroad.com/v1/chat/completions \
 | [`node-openai/`](node-openai) | OpenAI JS SDK with streaming. |
 | [`langchain/`](langchain) | LangChain `ChatOpenAI`: invoke, stream with usage, tool call. |
 | [`n8n/`](n8n) | n8n's built-in OpenAI credential with Scrokroad's Base URL: AI Agent / LLM Chain, plus an importable workflow. |
+| [`bruno/`](bruno) | Bruno collection: models, Chat Completions, Responses, Messages, count tokens, request lookup, limits. Run end-to-end with the Bruno CLI. |
 | [`codexbar/`](codexbar) | Local CodexBar plugin: your credit balance in the macOS menu bar (one free `GET /v1/credits`). |
 | [`mcp/`](mcp) | MCP configs for Claude Code, Cursor and VS Code (Copilot), plus a free `verify.sh`. |
 | [`docker-agent/`](docker-agent) | Docker Agent's built-in `scrokroad` provider: basic, image input (`capabilities.image`) and reasoning off (`extra_body`). Run end-to-end. |

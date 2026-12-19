@@ -1,0 +1,38 @@
+info:
+  name: Chat completion
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/chat/completions"
+  body:
+    type: json
+    data: |-
+      {
+        "model": "{{model}}",
+        "max_tokens": 300,
+        "messages": [{ "role": "user", "content": "Say hello in five words." }]
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // "Get request" reads this id.
+        bru.setVar("requestId", res.getHeader("x-request-id"));
+    - type: tests
+      code: |-
+        test("status is 200", function () {
+          expect(res.getStatus()).to.equal(200);
+        });
+        test("returns a choice", function () {
+          expect(res.getBody().choices.length).to.equal(1);
+        });
+
+settings:
+  encodeUrl: true
+
+docs: |-
+  OpenAI Chat Completions format. Paid. `max_tokens` sizes the hold on your balance.

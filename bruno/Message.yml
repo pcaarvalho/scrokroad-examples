@@ -1,0 +1,35 @@
+info:
+  name: Message
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/v1/messages"
+  headers:
+    - name: x-api-key
+      value: "{{process.env.SCROKROAD_API_KEY}}"
+    - name: anthropic-version
+      value: "2023-06-01"
+  body:
+    type: json
+    data: |-
+      {
+        "model": "{{model}}",
+        "max_tokens": 300,
+        "messages": [{ "role": "user", "content": "Say hello in five words." }]
+      }
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("status is 200", function () {
+          expect(res.getStatus()).to.equal(200);
+        });
+
+settings:
+  encodeUrl: true
+
+docs: |-
+  Anthropic Messages format, with the key in `x-api-key`. Paid.
