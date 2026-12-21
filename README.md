@@ -82,6 +82,7 @@ Uncensored models have refusal behaviour removed from the weights; otherwise the
 - Docs: https://scrokroad.com/docs/quickstart?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme
 - Coding agents: https://scrokroad.com/docs/coding-agents?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme
 - MCP: https://scrokroad.com/docs/mcp?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme
+- Dify: install the [Scrokroad plugin from the Dify Marketplace](https://marketplace.dify.ai/plugin/pcaarvalho/scrokroad) and paste your key. Setup and what was tested: https://scrokroad.com/docs/integrations/dify?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=readme-dify
 - Contact: hello@scrokroad.com · X: [@Scrokroad](https://x.com/Scrokroad)
 - Security reports: see [SECURITY.md](SECURITY.md)
 
