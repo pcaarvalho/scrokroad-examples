@@ -18,5 +18,8 @@ OPENAI_API_BASE=https://api.scrokroad.com/v1
 export ANTHROPIC_BASE_URL=https://api.scrokroad.com
 export ANTHROPIC_AUTH_TOKEN="$SCROKROAD_API_KEY"
 export ANTHROPIC_MODEL=<model-id>   # pin every model slot to the same id
+# Both, for models whose page lists the reasoning level "off"; neither otherwise. Why: ../claude-code/README.md
+export CLAUDE_CODE_EXTRA_BODY='{"thinking":{"type":"disabled"}}'
+export CLAUDE_CODE_MAX_OUTPUT_TOKENS="16000"
 
 Model ids and prices: https://scrokroad.com/models?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=security-tools

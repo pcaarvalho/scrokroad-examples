@@ -43,8 +43,8 @@ curl https://api.scrokroad.com/v1/chat/completions \
 
 | Folder | What it shows |
 |---|---|
-| [`claude-code/`](claude-code) | Claude Code on Scrokroad models: `env.sh` pins every model slot. Covers the pitfalls (missing pins, `/v1` in the base URL, cost display). |
-| [`opencode/`](opencode) | `opencode.jsonc` with `{env:…}` substitution, plus the background-service / `--standalone` note. |
+| [`claude-code/`](claude-code) | Claude Code on Scrokroad models: `env.sh` pins every model slot and starts with reasoning off and an output limit. Covers the pitfalls (missing pins, `/v1` in the base URL, cost display). |
+| [`opencode/`](opencode) | `opencode.jsonc` with `{env:…}` substitution, reasoning off and an output limit, plus the background-service / `--standalone` note. |
 | [`python-openai/`](python-openai) | OpenAI Python SDK, base URL `…/v1`. |
 | [`python-anthropic/`](python-anthropic) | Anthropic Python SDK, base URL without `/v1`. |
 | [`node-openai/`](node-openai) | OpenAI JS SDK with streaming. |
