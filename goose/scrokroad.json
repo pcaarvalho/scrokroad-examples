@@ -23,6 +23,14 @@
       "context_limit": 1048576
     },
     {
+      "name": "deepseek-v4.1-flash-uncensored",
+      "context_limit": 1048576
+    },
+    {
+      "name": "deepseek-v4.1-flash-uncensored-turbo",
+      "context_limit": 1048576
+    },
+    {
       "name": "glm-5.3-flash-uncensored",
       "context_limit": 1048576
     },
@@ -44,6 +52,10 @@
     },
     {
       "name": "minimax-m3.1-flash",
+      "context_limit": 1048576
+    },
+    {
+      "name": "qwen4-35b-uncensored",
       "context_limit": 1048576
     }
   ]
