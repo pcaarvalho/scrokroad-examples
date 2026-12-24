@@ -25,6 +25,20 @@ The config reads both values with OpenCode's `{env:…}` substitution, so it hol
   150 with it on (6 runs each). The trade-off is that some answers can be shallower: in OpenCode, asked about a Docker file, 1 of 3 answers with reasoning on clearly warned about an existing database, and none of 3 did with it off.
 - `context` is the model's `context_length` in `GET /v1/models`.
 
+## Test result: fix a failing test
+
+On December 23, 2026, we ran OpenCode 2.6.4 with DeepSeek V4.1 Flash 1214 Uncensored (`deepseek-v4.1-flash-uncensored`) in
+production, reasoning off, three times. We asked it to run a failing test, fix the code without changing the test, and run
+the test again.
+
+- In 3 of 3 runs it fixed the code and the test passed.
+- In 2 of the 3 it skipped the first test run we had asked for.
+- The three runs cost $0.01 in total.
+
+It is one small task, so it does not show how the model does on larger work.
+
+Setup for this model: https://scrokroad.com/guides/opencode/deepseek-v4.1-flash-uncensored?utm_source=github-examples&utm_medium=repo&utm_campaign=distribution-1217&utm_content=opencode-result
+
 ## Background service and your key
 
 OpenCode 2.x serves `opencode run` from a long-lived background service. That service keeps the environment it
