@@ -39,6 +39,10 @@
       "context_limit": 1048576
     },
     {
+      "name": "glm-5.4-uncensored",
+      "context_limit": 1048576
+    },
+    {
       "name": "kimi-k3.1-pro",
       "context_limit": 1048576
     },
